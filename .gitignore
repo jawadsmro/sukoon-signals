@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/raw/*.parquet
+data/processed/*.csv
+data/processed/*.json
+artifacts/*.joblib
+artifacts/metrics.json
+!artifacts/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
